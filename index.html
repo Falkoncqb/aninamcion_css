@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CVET - Veterinaria y Alimentos</title>
+    <!-- Importación del archivo CSS externo -->
+    <link rel="stylesheet" href="asset/style.css">
+    <!-- Tailwind CSS para utilidades rápidas de espaciado -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+    <!-- Menú Lateral / Superior para móviles -->
+    <aside class="sidebar">
+        <div class="logo-container">
+            <!-- Imagen en carpeta images -->
+            <img src="images/logocvet.jpg" alt="Logo CVET" onerror="this.src='https://via.placeholder.com/150?text=CVET+Logo'">
+            <h1 class="logo-text">CVET Veterinaria</h1>
+        </div>
+        <nav class="nav-menu">
+            <a href="#productos">Productos</a>
+            <a href="#alimentos">Alimentos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </aside>
+
+    <!-- Contenido Principal -->
+    <main class="main-content">
+        
+        <!-- Sección Productos -->
+        <section id="productos">
+            <h2>Nuestros Productos</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="images/shampoo1.jpg" alt="Shampoo de mascota 1" onerror="this.src='https://images.unsplash.com/photo-1583947581924-860bda6a26df?auto=format&fit=crop&w=400&q=80'">
+                    <div class="item-info">
+                        <h3>Shampoo Hidratante</h3>
+                        <p>Para piel sensible</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/shampoo2.jpg" alt="Shampoo de mascota 2" onerror="this.src='https://images.unsplash.com/photo-1516733725897-1aa73b87c8e8?auto=format&fit=crop&w=400&q=80'">
+                    <div class="item-info">
+                        <h3>Shampoo Brillo Extremo</h3>
+                        <p>Con extractos naturales</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/shampoo3.jpg" alt="Shampoo de mascota 3" onerror="this.src='https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=400&q=80'">
+                    <div class="item-info">
+                        <h3>Shampoo Cachorros</h3>
+                        <p>Fórmula sin lágrimas</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Alimentos -->
+        <section id="alimentos" class="section-alt">
+            <h2>Alimentos para Mascotas</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="images/alimento1.jpg" alt="Alimento de mascota 1" onerror="this.src='https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=400&q=80'">
+                    <div class="item-info">
+                        <h3>Premium Adulto</h3>
+                        <p>Proteína de alta calidad</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/alimento2.jpg" alt="Alimento de mascota 2" onerror="this.src='https://images.unsplash.com/photo-1602491673980-73aa38de027a?auto=format&fit=crop&w=400&q=80'">
+                    <div class="item-info">
+                        <h3>Feline Gourmet</h3>
+                        <p>Control de bolas de pelo</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/alimento3.jpg" alt="Alimento de mascota 3" onerror="this.src='https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?auto=format&fit=crop&w=400&q=80'">
+                    <div class="item-info">
+                        <h3>Puppy Growth</h3>
+                        <p>Crecimiento saludable</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer / Contacto -->
+        <footer id="contacto">
+            <div class="footer-item">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M0 3.5A1.5 1.5 0 0 1 1.5 2h13A1.5 1.5 0 0 1 16 3.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 12.5v-9zM1.5 3a.5.5 0 0 0-.5.5v9a.5.5 0 0 0 .5.5h13a.5.5 0 0 0 .5-.5v-9a.5.5 0 0 0-.5-.5h-13z"/>
+                    <path d="M15.383 3.5l-6.754 6.754a.854.854 0 0 1-1.258 0L.617 3.5H15.383z"/>
+                </svg>
+                <span>contacto@funnelatf.cl</span>
+            </div>
+            <div class="footer-item">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/>
+                    <path d="M2 0a2 2 0 0 0-2 2v12.793a.5.5 0 0 0 .707.453l.674-.337A3.742 3.742 0 0 1 3 14.5H13a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H2z"/>
+                </svg>
+                <a href="http://www.funnelatf.cl" target="_blank">www.funnelatf.cl</a>
+            </div>
+            <div class="footer-item">
+                <span>© 2025 CVET Veterinaria</span>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        // Navegación suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
